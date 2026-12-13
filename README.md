@@ -1,4 +1,4 @@
-# \# Team Project
+# Team Project
 
 # Учебный проект по командной разработке в GitHub.
 
